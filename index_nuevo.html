@@ -252,6 +252,12 @@ body{font-family:var(--font-body);background:var(--gray-100);color:var(--gray-90
 .inv-status.low{background:var(--amber-light);color:var(--amber)}
 .inv-status.out{background:var(--red-light);color:var(--red)}
 
+/* TABS PARA CAROL */
+.tab-navigation{display:flex;gap:8px;margin-bottom:2rem;border-bottom:2px solid var(--gray-200);padding-bottom:0}
+.tab-btn{padding:12px 24px;border:none;background:transparent;color:var(--gray-600);font-size:14px;font-weight:500;cursor:pointer;border-bottom:3px solid transparent;transition:all .2s;font-family:var(--font-body)}
+.tab-btn:hover{color:var(--red);background:var(--gray-50)}
+.tab-btn.active{color:var(--red);border-bottom-color:var(--red);font-weight:600}
+
 /* RESPONSIVE */
 @media(max-width:768px){
   .app-body{padding:1rem}
